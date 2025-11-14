@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cancer Awareness Support</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<nav>
+<h2 class="logo">HopeCare</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#quotes">Quotes</a></li>
+</ul>
+</nav>
+<div class="hero" id="home">
+<h1>Support. Strength. Awareness.</h1>
+<p>Together we fight, together we rise.</p>
+<a href="#contact" class="btn">Get in Touch</a>
+</div>
+</header>
+
+
+<section class="banner-section">
+<img class="banner" src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Cancer Awareness Banner" />
+</section>
+
+
+<div class="container" id="contact">
+<h2>Contact Us</h2>
+<p class="sub">We would love to hear from you.</p>
+<form>
+<div class="row">
+<input type="text" placeholder="Your Name" required />
+<input type="email" placeholder="Your Email" required />
+</div>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+
+<div class="container quotes" id="quotes">
+<h2>Real-Time Inspirational Quote</h2>
+<p class="sub">Refresh to get a new motivational message.</p>
+<p id="quote">Loading quote...</p>
+<button onclick="loadQuote()" class="btn small">New Quote</button>
+</div>
+
+
+<footer>
+<p>© 2025 HopeCare • Cancer Awareness Initiative</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

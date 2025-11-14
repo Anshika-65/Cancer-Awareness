@@ -1,0 +1,115 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', sans-serif;
+background: #f7f7f7;
+color: #333;
+}
+
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+background: white;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+nav .logo {
+font-weight: bold;
+color: #ff6fa8;
+font-size: 24px;
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+nav ul li a {
+text-decoration: none;
+color: #444;
+font-weight: 500;
+transition: 0.3s;
+}
+nav ul li a:hover {
+color: #ff6fa8;
+}
+
+.hero {
+text-align: center;
+padding: 70px 20px;
+background: linear-gradient(rgba(255,111,168,0.6), rgba(255,111,168,0.6)), url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6');
+background-size: cover;
+background-position: center;
+color: white;
+}
+.hero h1 {
+font-size: 42px;
+margin-bottom: 10px;
+}
+.hero p {
+}
+
+.banner-section img {
+width: 100%;
+max-height: 350px;
+object-fit: cover;
+}
+
+.container {
+max-width: 900px;
+margin: auto;
+padding: 40px 20px;
+text-align: center;
+}
+.sub {
+color: #666;
+margin-bottom: 20px;
+}
+form {
+background: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: left;
+}
+.row {
+display: flex;
+gap: 15px;
+margin-bottom: 15px;
+}
+input, textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 5px;
+width: 100%;
+font-size: 14px;
+}
+
+.quotes {
+background: white;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+background: #222;
+color: white;
+text-align: center;
+padding: 15px 0;
+margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+.row {
+flex-direction: column;
+}
+nav ul {
+display: none;
+}
+}
+
+
+
+
